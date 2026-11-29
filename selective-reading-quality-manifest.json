@@ -1,0 +1,738 @@
+[
+  {
+    "contractVersion": 1,
+    "contentId": "selective_poetry_sonnet_18",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "53af9b7abaacfe895d7e3ccf43e93025e633fc81d1b6bc19f1e0e284e74529b2",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_1_the_hidden_brook_advanced",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "0728b9d841275efe3436143c3839a71ebee5b00e52ab1cbd504e99796e00cef2",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_1_the_hidden_brook_developing",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "80d5f5268083a6b920f314e6adcc6edc95342bc5a13050ea00ac65f47ddd7844",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_1_the_hidden_brook_foundation",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "de758c5ae25bd3f7112d1d8c17844c64de12456343404d6cb989456c153f11dd",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_2_the_hidden_brook_advanced",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "0793bbefbea6f4382afad68b47ac04f98304aa12d4c3dfe5e9917519d9cb94cd",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_2_the_hidden_brook_developing",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "66ed1001a128f0176577c85f8cd052059c64178c42fffc0d7b293e7aef608d57",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_2_the_hidden_brook_foundation",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "bbbf64c4dea47afc2964e83d8a547fe8d0d29967a0fa6d1aaa6bd23667cf2c89",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_3_the_hidden_brook_advanced",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "06fcbc7c84b76689bf7fd12f9cd203e9c2f4b039fef8b59a1abc958af3280008",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_3_the_hidden_brook_developing",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "83ca7b50983f4a4716aaed08883dcc18972a4435f7918d70c4ccf16a9e38c58a",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_3_the_hidden_brook_foundation",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "010c643c00db29cf66f675daf976368865cd561be9819a82c465c8084e506510",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_4_the_hidden_stream_advanced",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "7ecd5845b490ac675a68ac7a75064bc37ee0f49806a66d1e1a20a71781829c33",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_4_the_hidden_stream_developing",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "d8a4f7cb2f3b5b174fa9808fc6f72e2e93ab6f77b59d9fbded7db1bcefbec988",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_4_the_hidden_stream_foundation",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "f9527e7ffbc729b85260623ba33ea25baf503a68264c03bb8b7dacde827decff",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_5_the_old_lighthouse_advanced",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "e7f257df574c75fd766423d1bc8dc9cee5be7dbe2af9fe778169fbf02ce2063f",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_5_the_old_lighthouse_developing",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "d96c9aac3611667d7f01c0e822cf08a8129f94f727bb2bfdf7d36a7631ae8269",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_5_the_old_lighthouse_foundation",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "6b92756b2a18e10b0f636e3cecf3c796f9c9fef1159a93ebbdca7e231661c28c",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_6_the_hidden_stream_advanced",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "eb76e368c0b8ba4fd81daeea253203bc1ab93173dfef27fe1a8d2e2c93edb049",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_6_the_hidden_stream_developing",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "2760eaa428a9f42e66f896a83205c7d1d5b879fbcbae5956e07673dc6bf85f26",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_6_the_hidden_stream_foundation",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "68284625bd270747ac37d5e912d1e56cc71e447ed76d3c76eba9620ffbd6e206",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_7_ocean_whisper_advanced",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "95ec5880cc3b3aeba804a70f793e7cddd2c7a24cac1508ac967985f44f8a9aa1",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_7_ocean_whisper_developing",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "7f41f5ae1b092b08c6238c6dfa1ac71101213d491d27496cbac03ba71a466d74",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_7_ocean_whisper_foundation",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "03db652a58088378b98463b1a22c1cca5bb3ce1dc791bdf315c95c0903ea38b9",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_comparative_1_3e92ca5caf",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "e407122be2477ba2382e426b10969d469bdc61275d38e8031dc85db884bb4fc6",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_comparative_2_bed26d13c4",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "9bbffd2d8cd9b4264f994535e79a490f891790e5ff88b7ca1fe4e8e3a35610e9",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_comparative_3_78aabc397e",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "896288b01f184405fbacd5816bed57752f954113cad47e4ca0b5e5cf477d0f19",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_comparative_4_73a85970e4",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "0a2387accb4d223184335df2b33f84c1b4dd24320bfda4425f6e2336fe9991cb",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_comparative_5_28ab112e45",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "f4ee090388003e315a2abba55d574b3d634a10edc533ad09a905594a2d1f6299",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_gapped_text_10_51635f8d40",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "ebcb6df4b256a74b5b811e8853cc5e74d0e96aa906937e9c1138b6f553b55ddb",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_gapped_text_6_c278ea141f",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "a34f57060594674282b3c383f466edac17e22af7f636e4331832287a88e35e04",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_gapped_text_7_3155fd0b90",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "a72bf3ce08313c451d660083a868f5ba5c2db25151ff13b11346216222ee0699",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_gapped_text_8_0ff5731677",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "e0f629739808799c17233ccdeaf28bda60263003070e8db4d5baec3e8febedcc",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  },
+  {
+    "contractVersion": 1,
+    "contentId": "w_2026_w48_gapped_text_9_2a671a3767",
+    "contentType": "selective_reading",
+    "contentVersion": "b62829c5aef9cc4b0ea6cfe4a6ffb4ec42665a2278876afddf1c3f76e54ad529",
+    "contentHash": "1fdd5600cb4c6cb23cd4c4bb648453f668580157fa776e76b7679fcb1d623389",
+    "validatorVersion": "selective-reading-verifier-v8:gemini:gemini-3.5-flash-lite:repair=gemini-3.5-flash-lite",
+    "policyVersion": "selective-reading-quality-v1",
+    "outcome": "PASS",
+    "publicationEligible": true,
+    "publicationStatus": "APPROVED",
+    "evidence": [
+      {
+        "check": "selective_reading_verifier",
+        "outcome": "PASS",
+        "required": true,
+        "evidenceRefs": [
+          "selective-reading-verifier"
+        ]
+      }
+    ],
+    "validatedAt": "2026-11-29T08:51:05.049Z"
+  }
+]
