@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 4,
+  "runId": "retry-3572340b-02bf-48e4-bd96-e3be4b700a94",
+  "startedAt": "2026-12-06T13:15:00.054Z",
+  "finishedAt": "2026-12-06T13:15:00.054Z",
+  "discovered": 0,
+  "accepted": 0,
+  "acceptedEnriched": 0,
+  "acceptedPendingEnrichment": 0,
+  "duplicates": 0,
+  "rejected": 0,
+  "failed": 0,
+  "sources": [],
+  "rejections": [],
+  "enrichmentDeferrals": [],
+  "migration": {
+    "attempted": 0,
+    "enriched": 0,
+    "rejected": 0
+  },
+  "migrationRejections": []
+}
