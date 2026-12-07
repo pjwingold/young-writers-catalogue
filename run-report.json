@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 4,
+  "runId": "0805f612-6c72-4fd5-89ec-2f2586ca3cd0",
+  "startedAt": "2026-12-07T02:44:22.175Z",
+  "finishedAt": "2026-12-07T02:49:46.007Z",
+  "discovered": 73,
+  "accepted": 0,
+  "acceptedEnriched": 0,
+  "acceptedPendingEnrichment": 0,
+  "duplicates": 3,
+  "rejected": 39,
+  "failed": 31,
+  "sources": [
+    {
+      "sourceId": "nasa",
+      "discovered": 4,
+      "accepted": 0,
+      "duplicates": 0,
+      "rejected": 2,
+      "failed": 2,
+      "discoveryFailed": false
+    },
+    {
+      "sourceId": "noaa",
+      "discovered": 19,
+      "accepted": 0,
+      "duplicates": 0,
+      "rejected": 10,
+      "failed": 9,
+      "discoveryFailed": false
+    },
+    {
+      "sourceId": "usgs",
+      "discovered": 11,
+      "accepted": 0,
+      "duplicates": 0,
+      "rejected": 8,
+      "failed": 3,
+      "discoveryFailed": false
+    },
+    {
+      "sourceId": "nps",
+      "discovered": 17,
+      "accepted": 0,
+      "duplicates": 3,
+      "rejected": 9,
+      "failed": 5,
+      "discoveryFailed": false
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "discovered": 22,
+      "accepted": 0,
+      "duplicates": 0,
+      "rejected": 10,
+      "failed": 12,
+      "discoveryFailed": false
+    }
+  ],
+  "rejections": [
+    {
+      "sourceId": "nasa",
+      "canonicalUrl": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "reason": "length_out_of_range"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://www.fisheries.noaa.gov/feature-story/fishermen-invite-noaa-staff-world-bottom-longline-fisheries-and-cooperative-research",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "usgs",
+      "canonicalUrl": "https://www.usgs.gov/news/featured-story/he-ahi-he-aina-fire-comes-land",
+      "reason": "length_out_of_range"
+    },
+    {
+      "sourceId": "nps",
+      "canonicalUrl": "https://www.nps.gov/articles/000/black-footed-ferret-wica.htm",
+      "reason": "excluded_topic"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580701/pride-pack-senior-airman-don-flowers",
+      "reason": "length_out_of_range"
+    },
+    {
+      "sourceId": "nasa",
+      "canonicalUrl": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://www.fisheries.noaa.gov/feature-story/noaas-ocean-restoration-investments-boost-californias-coastal-economy",
+      "reason": "excluded_topic"
+    },
+    {
+      "sourceId": "usgs",
+      "canonicalUrl": "https://www.usgs.gov/news/featured-story/helping-prepare-nation-against-landslide-threats",
+      "reason": "excluded_topic"
+    },
+    {
+      "sourceId": "nps",
+      "canonicalUrl": "https://www.nps.gov/articles/000/programmatic-partner-profile-friends-of-kenilworth-aquatic-gardens.htm",
+      "reason": "length_out_of_range"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580686/davis-monthan-breaks-ground-pararescue-memorial",
+      "reason": "missing_metadata"
+    },
+    {
+      "sourceId": "nasa",
+      "canonicalUrl": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://oceanexplorer.noaa.gov/news/professional-development-workshop-deep-sea-science-palau/",
+      "reason": "third_party_content"
+    },
+    {
+      "sourceId": "usgs",
+      "canonicalUrl": "https://www.usgs.gov/news/featured-story/usgs-celebrates-national-hunting-and-fishing-day-occasion-deep-ties-across",
+      "reason": "third_party_content"
+    },
+    {
+      "sourceId": "nps",
+      "canonicalUrl": "https://www.nps.gov/articles/000/sodn_wildlife-monitoring-chiricahua-2022.htm",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580568/62d-airlift-wing-fabrication-flight-three-teams-one-fight",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "nasa",
+      "canonicalUrl": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "reason": "length_out_of_range"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://www.fisheries.noaa.gov/feature-story/first-farm-permitted-california-aquaculture-opportunity-area",
+      "reason": "excluded_topic"
+    },
+    {
+      "sourceId": "usgs",
+      "canonicalUrl": "https://www.usgs.gov/news/featured-story/america-250-seen-space",
+      "reason": "third_party_content"
+    },
+    {
+      "sourceId": "nps",
+      "canonicalUrl": "https://www.nps.gov/articles/000/paleontology-of-anza-borrego-desert-state-park-national-natural-landmark.htm",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580822/iowa-air-national-guard-activates-270th-contingency-response-squadron",
+      "reason": "missing_metadata"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://oceanexplorer.noaa.gov/news/pathways-to-discovery/",
+      "reason": "licence_uncertain"
+    },
+    {
+      "sourceId": "usgs",
+      "canonicalUrl": "https://www.usgs.gov/news/featured-story/landsat-illustrates-life-cycle-a-mine",
+      "reason": "third_party_content"
+    },
+    {
+      "sourceId": "nps",
+      "canonicalUrl": "https://www.nps.gov/articles/000/the-origins-of-cave-gypsum-in-the-snake-range.htm",
+      "reason": "duplicate_url"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580813/212th-engineering-installation-squadron-airmen-complete-team-chief-academy",
+      "reason": "missing_metadata"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://oceanexplorer.noaa.gov/news/from-data-to-discovery-unlocking-ocean-secrets-with-edna/",
+      "reason": "third_party_content"
+    },
+    {
+      "sourceId": "usgs",
+      "canonicalUrl": "https://www.usgs.gov/news/featured-story/landsat-work-usgs-informing-domestic-lithium-development",
+      "reason": "third_party_content"
+    },
+    {
+      "sourceId": "nps",
+      "canonicalUrl": "https://www.nps.gov/articles/000/discovering-the-first-fossil-insects-in-badlands-national-park.htm",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580570/preserving-aviation-history-niagara-falls-air-reserve-station",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://oceanexplorer.noaa.gov/news/blue-technology-education-workshop/",
+      "reason": "third_party_content"
+    },
+    {
+      "sourceId": "usgs",
+      "canonicalUrl": "https://www.usgs.gov/news/featured-story/hurricane-readiness-2026-usgs-tools-help-communities-stay-safe",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "nps",
+      "canonicalUrl": "https://www.nps.gov/articles/000/stewardship-of-paleontological-resources-in-the-national-park-service.htm",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580663/first-b-52-arrives-boeing-san-antonio-cerp-modification",
+      "reason": "licence_uncertain"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://www.fisheries.noaa.gov/feature-story/united-states-expands-fishing-opportunities-us-fishermen-and-secures-historic-win",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "usgs",
+      "canonicalUrl": "https://www.usgs.gov/news/featured-story/could-gas-hydrates-help-meet-future-energy-needs-new-alaska-research-offers",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "nps",
+      "canonicalUrl": "https://www.nps.gov/articles/000/badl-fossil-lab-past-projects.htm",
+      "reason": "licence_uncertain"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580817/idaho-netherlands-building-partnerships-strengthening-readiness",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://www.fisheries.noaa.gov/feature-story/new-fish-passage-guidelines-outline-keys-successful-projects-help-streamline-approvals",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "usgs",
+      "canonicalUrl": "https://www.usgs.gov/news/featured-story/what-a-solar-superstorm-could-mean-us",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "nps",
+      "canonicalUrl": "https://www.nps.gov/articles/000/listening-for-maui-s-dwindling-population-of-unique-forest-birds.htm",
+      "reason": "licence_uncertain"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580551/preamble-2027-great-new-england-air-show-blue-angels-pilots-visit-patriot-wing",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://oceanexplorer.noaa.gov/news/noaa-ocean-exploration-and-partners-host-deep-sea-educator-workshop-in-american-samoa/",
+      "reason": "third_party_content"
+    },
+    {
+      "sourceId": "usgs",
+      "canonicalUrl": "https://www.usgs.gov/news/featured-story/usgs-releases-aftershock-forecast-m88-russian-kamchatka-peninsula-earthquake",
+      "reason": "excluded_topic"
+    },
+    {
+      "sourceId": "nps",
+      "canonicalUrl": "https://www.nps.gov/articles/000/the-parking-lot-sauropod-of-dinosaur-national-monument-part-1.htm",
+      "reason": "length_out_of_range"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580617/86th-airlift-wing-hosts-holiday-family-vigilance-briefing",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://oceanexplorer.noaa.gov/news/beckmann-article/",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "usgs",
+      "canonicalUrl": "https://www.usgs.gov/news/featured-story/earth-sky-how-minerals-create-dazzling-colors-independence-day-fireworks",
+      "reason": "third_party_content"
+    },
+    {
+      "sourceId": "nps",
+      "canonicalUrl": "https://www.nps.gov/articles/000/designing-monitoring-strategies-for-national-park-service-fossils.htm",
+      "reason": "excluded_topic"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/578448/161st-intelligence-squadron-strengthens-readiness-and-partnerships-hawaii",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://oceanexplorer.noaa.gov/news/cnmi-exploration-mapping/",
+      "reason": "third_party_content"
+    },
+    {
+      "sourceId": "nps",
+      "canonicalUrl": "https://www.nps.gov/articles/000/how-geology-shapes-stream-chemistry-in-parks-of-the-national-capital-region.htm",
+      "reason": "duplicate_url"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580562/301-mxs-welcomes-new-commander",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://oceanexplorer.noaa.gov/news/noaas-new-data-portal-advances-marine-edna-data-sharing-and-use/",
+      "reason": "third_party_content"
+    },
+    {
+      "sourceId": "nps",
+      "canonicalUrl": "https://www.nps.gov/articles/moose-research-in-rocky-mountain-national-park.htm",
+      "reason": "excluded_topic"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580700/legacy-vigilance-clear-space-force-station",
+      "reason": "licence_uncertain"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://www.fisheries.noaa.gov/feature-story/improved-training-and-networking-speeds-responses-entangled-whales-southern-california",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "nps",
+      "canonicalUrl": "https://www.nps.gov/articles/000/a-closer-look-at-chironomids.htm",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580801/guardian-week-kicks-off-welcoming-top-40-elite-space-force-teams-guardian-arena-iv",
+      "reason": "licence_uncertain"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://oceanexplorer.noaa.gov/news/fish-distribution/",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "nps",
+      "canonicalUrl": "https://www.nps.gov/articles/000/a-paleontological-resource-inventory-of-national-park-service-coastal-parks.htm",
+      "reason": "excluded_topic"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580390/f-22-raptor-demonstration-team-announces-2027-2028-pilot",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://www.fisheries.noaa.gov/feature-story/north-pacific-fishery-management-process-rooted-science-and-stewardship",
+      "reason": "length_out_of_range"
+    },
+    {
+      "sourceId": "nps",
+      "canonicalUrl": "https://www.nps.gov/articles/000/goga_caught-on-camera.htm",
+      "reason": "licence_uncertain"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580790/128th-arw-chief-kuspa-reflects-35-years-service-leadership-and-family-legacy",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://www.fisheries.noaa.gov/feature-story/new-research-finds-culling-seals-sea-lions-ocean-unlikely-benefit-salmon",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "nps",
+      "canonicalUrl": "https://www.nps.gov/articles/000/can-the-cuyahoga-river-support-rare-wildlife.htm",
+      "reason": "duplicate_url"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580676/aircrew-flight-equipment-essential-27th-sow",
+      "reason": "excluded_topic",
+      "contentDiagnostic": "casualty_or_death"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://www.fisheries.noaa.gov/feature-story/genetic-study-examines-population-structure-nine-rockfish-species-north-pacific",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580758/taking-care-team-moody-airmans-attic-expands-support-airmen-and-families",
+      "reason": "missing_metadata"
+    },
+    {
+      "sourceId": "noaa",
+      "canonicalUrl": "https://www.fisheries.noaa.gov/feature-story/fishery-and-ocean-observations-wanted-what-did-you-see-water-2026",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580613/down-leash-journey-commitment-and-care",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580647/silent-nights-stronger-bites-mcconnell-upgrades-k-9-kennels",
+      "reason": "article_quality_not_approved"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580729/deck-halls-safely-tinker-fire-prevention-offers-christmas-safety-tips",
+      "reason": "licence_uncertain"
+    },
+    {
+      "sourceId": "dvids_air_force",
+      "canonicalUrl": "https://www.dvidshub.net/news/580656/10th-air-force-reserve-airmen-train-with-joint-partners-during-steel-knight-26",
+      "reason": "article_quality_not_approved"
+    }
+  ],
+  "enrichmentDeferrals": [],
+  "migration": {
+    "attempted": 191,
+    "enriched": 0,
+    "rejected": 0
+  },
+  "migrationRejections": []
+}
